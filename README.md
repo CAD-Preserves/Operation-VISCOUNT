@@ -52,7 +52,7 @@ This brute-force pathway was split into four separate tools:
 3. Custom computer vision models fine-tuned for georeferencing and segmentation, used in reconstructing subadministrative divisions. See [Harbinger](https://github.com/ConfoederatioVF/Harbinger) for the previous generation of this model.
 4. Historical toponym harnesses using System One models for name/settlement flagging paired with remediation agents.
 
-Finally, automated test gates were imposed for kriging, mass-conservation, and and anti-synthetic data gaps, alongside invariant contracts to prevent behavioural regression. After passing, subchapters would be passed off to humans for manual review via [Dataview](https://dataview.confoederatio.org/) driven EDA and CI/CD.
+Finally, automated test gates were imposed for kriging and mass-conservation, alongside invariant contracts to prevent behavioural regression, mass culling, or ungrounded synthetic data. After passing, subchapters would be passed off to humans for manual review via [Dataview](https://dataview.confoederatio.org/) driven EDA and CI/CD.
 
 **Dasymetric Allocation:**
 
