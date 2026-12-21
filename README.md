@@ -7,6 +7,9 @@
 > [!IMPORTANT]
 > Within **Confoederatio**, <ins>Operations</ins> refer to internal sprints whose codebases are not planned to be maintained for the long-term, unlike <ins>Projects</ins>, which are intended to face end users. Operational outputs are typically entrusted to the **Preservés** after completion.
 
+> [!WARNING]
+> You are looking at **internal research**. Internal research is not typically intended or optimised for end users, and contains primitive artefacts which often need correction at later data pipeline stages, or human review.
+
 <img src = "https://cdn.confoederatio.org/velkscala/viscount_planning_map.png" width = "100%">
 <div align = "center">Figure 1. Macroregions by order-of-precedence within VISCOUNT, grouped by statistical convenience. Codenames are used to avoid geographical/cultural connotations.</div>
 
@@ -45,15 +48,11 @@ As a bottom-up effort aimed at assessing human population across the entire glob
 
 This brute-force pathway was split into four separate tools:
 1. Recursive scrapers, typically using Puppeteer/Selenium.
-2. Frontier LLM\* swarms, used in retrieval-augmented generation in swarms of auditor-worker pairs.
-3. Custom computer vision models fine-tuned for georeferencing and segmentation, used in reconstructing subadministrative divisions. See [Harbinger](https://github.com/ConfoederatioVF/Harbinger) for the previous generation of this model. We were able to offload Harbinger II's training onto a pair of rented NVIDIA A100s, with a training dataset of n=32.718 images (n=2.543 out-of-sample). We are still discussing what to do with this model, so I will not go into much detail on it here.
-4. Historical toponym harnesses using System One models (Jev) for name/settlement flagging paired with remediation agents.
+2. Retrieval-augmented generation (RAG) over the scraper-built context, typically in swarms of auditor-worker pairs with enforced spot-checks.
+3. Custom computer vision models fine-tuned for georeferencing and segmentation, used in reconstructing subadministrative divisions. See [Harbinger](https://github.com/ConfoederatioVF/Harbinger) for the previous generation of this model.
+4. Historical toponym harnesses using System One models for name/settlement flagging paired with remediation agents.
 
 Finally, automated test gates were imposed for kriging, mass-conservation, and and anti-synthetic data gaps, alongside invariant contracts to prevent behavioural regression. After passing, subchapters would be passed off to humans for manual review via [Dataview](https://dataview.confoederatio.org/) driven EDA and CI/CD.
-
-This cost us quite a bit. We ran 4.145 recursive scrapers for a total of n=15.832 papers (n=6.018 archived on disk, counting PDFs only), and 8.862 frontier agents (which were not involved in scraping) running over about a month, with ~33,92B tokens in spend (92,6% cached). Raw research files amounted to ~82,7GB compressed. Fortunately, Harbinger II was able to converge on both georeferencing and segmentation, hitting >95% IoU for both scenarios.
-
-<sub>\*Frontier LLMs included Gemini 4 Neon xHigh, Claude Opus 5.5 Medium/High, Kimi K3/Kimi K3.1 Pro, and GPT-6.2 Astra. The latter was used only in orchestration and mathematical tasks.</sub>
 
 **Dasymetric Allocation:**
 
