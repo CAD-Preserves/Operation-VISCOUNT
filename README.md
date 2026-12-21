@@ -48,7 +48,7 @@ As a bottom-up effort aimed at assessing human population across the entire glob
 
 This brute-force pathway was split into four separate tools:
 1. Recursive scrapers, typically using Puppeteer/Selenium.
-2. Retrieval-augmented generation (RAG) over the scraper-built context, typically in swarms of auditor-worker pairs with enforced spot-checks.
+2. Retrieval-augmented generation (RAG) over the scraper-built context, typically in swarms of auditor-worker pairs with enforced random spot-checks. Once finished, a system-wide auditing swarm was used to ensure complete coverage prior to handoff for human refinement.
 3. Custom computer vision models fine-tuned for georeferencing and segmentation, used in reconstructing subadministrative divisions. See [Harbinger](https://github.com/ConfoederatioVF/Harbinger) for the previous generation of this model.
 4. Historical toponym harnesses using System One models for name/settlement flagging paired with remediation agents.
 
