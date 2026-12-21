@@ -62,6 +62,6 @@ For an initial substrata, we modelled carrying capacity based on a coupled Miami
 <img src = "https://cdn.confoederatio.org/velkscala/carrying_capacity_10000BC.png" width = "100%">
 <div align = "center">Figure 3. Modelled carrying capacity for 10000BC, factoring in coastal changes (Hollinger).</div><br>
 
-Finally, for substrata regression kriging, we made sure to scrape every publicly-accessible archaeological register open to the internet. This was kriged over the carrying capacity substrata, and scaled by regional chapter estimations. Bottom-up scaling was used to preserve finer administrative details where enumerations and reliable estimates were present, following an ADM3 > ADM2 > ADM1 schedule with temporal reconciliation. 
+Finally, for substrata regression kriging, we made sure to scrape every publicly-accessible archaeological register open to the internet. This was kriged over the carrying capacity substrata, and scaled by regional chapter estimations. Bottom-up scaling was used to preserve finer administrative details where enumerations and reliable estimates were present, following an ADM3 > ADM2 > ADM1 schedule with temporal reconciliation and coarse mass conservation.
 
 This yielded true substrata population rasters which could then be composited for Velkscala, via settlement composition and reconciliation, ensuring globally consistent population rasters.
