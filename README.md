@@ -15,7 +15,7 @@
 
 ## Abstract.
 
-**VISCOUNT** was arranged as a hybrid headcount reassessment and subadministrative mapping effort for [Eoscala](https://github.com/ConfoederatioVF/Eoscala) and [Atlas](https://github.com/ConfoederatioVF/Atlas) across the entire Holocene. It was originally developed between 8 November 2026 and 11 December 2026, and functions purely as an intermediate layer for Stadestér/Velkscala, providing substrata rasters and settlement gazetteers for later processing.
+**VISCOUNT** was a headcount reassessment and subadministrative mapping effort developed for [Velkscala](https://github.com/ConfoederatioVF/Velkscala) and [Atlas](https://github.com/ConfoederatioVF/Atlas) across the entire Holocene. It was originally developed between 8 November 2026 and 11 December 2026, and functions purely as a raw input for Stadestér/Velkscala, providing substrata rasters and settlement gazetteers for later processing in areas more established datasets do not cover.
 - E-mail: [vf@confoederatio.org](mailto:vf@confoederatio.org)
 - Viscount Research Dump: [Datavault](https://datavault.confoederatio.org/s/KQGzFH3xmYpcAXC) | [Intellte](https://intellte.confoederatio.org/) | ⚠️ The latter website is a WIP for storing internal research and manuscripts.
 - **Repositories by macroregion:** [1. CENTAUR-II](https://github.com/CAD-Preserves/CENTAUR) | [2. POLARIS-II](https://github.com/CAD-Preserves/POLARIS) | [3. PRETA](https://github.com/CAD-Preserves/PRETA) | [4. JADE](https://github.com/CAD-Preserves/JADE) | [5. INDUS](https://github.com/CAD-Preserves/INDUS) | [6. CASTLE](https://github.com/CAD-Preserves/CASTLE) | [7. MANDALA](https://github.com/CAD-Preserves/MANDALA) | [8. SARAY](https://github.com/CAD-Preserves/SARAY) | [9. HANDBOOK](https://github.com/CAD-Preserves/HANDBOOK) | [10. MAGNETIC](https://github.com/CAD-Preserves/MAGNETIC) | [11. QUIPU](https://github.com/CAD-Preserves/QUIPU) | [12. JAGUAR](https://github.com/CAD-Preserves/JAGUAR) | [13. AUSTRAL](https://github.com/CAD-Preserves/AUSTRAL) | [14. NICETHI](https://github.com/CAD-Preserves/NICETHI)
@@ -52,7 +52,7 @@ This brute-force pathway was split into four separate tools:
 3. Custom computer vision models fine-tuned for georeferencing and segmentation, used in reconstructing subadministrative divisions. See [Harbinger](https://github.com/ConfoederatioVF/Harbinger) for the previous generation of this model.
 4. Historical toponym harnesses using System One models for name/settlement flagging paired with remediation agents.
 
-Finally, automated test gates were imposed for kriging and mass-conservation, alongside invariant contracts to prevent behavioural regression, mass culling, or ungrounded synthetic data. After passing, subchapters would be passed off to humans for manual review via [Dataview](https://dataview.confoederatio.org/) driven EDA and CI/CD.
+Finally, automated test gates were imposed for kriging and mass-conservation, alongside invariant contracts to prevent behavioural regression, mass culling, or ungrounded synthetic data. After passing, subchapters would be passed off for human-in-the-loop refinement and manual review via [Dataview](https://dataview.confoederatio.org/)-driven EDA and CI/CD.
 
 **Dasymetric Allocation:**
 
